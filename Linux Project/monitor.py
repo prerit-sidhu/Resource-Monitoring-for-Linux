@@ -19,7 +19,7 @@ init(autoreset=True)
 LOG_DIR = "logs"
 LOG_FILE = os.path.join(LOG_DIR, "system_usage.log")
 MAX_LOG_SIZE = 10 * 1024 * 1024  # 10 MB
-REFRESH_INTERVAL = 2  # seconds
+REFRESH_INTERVAL = 5  # seconds
 CPU_ALERT_THRESHOLD = 80  # percent
 MEM_ALERT_THRESHOLD = 85  # percent
 DISK_ALERT_THRESHOLD = 90  # percent
@@ -290,4 +290,5 @@ if __name__ == "__main__":
         monitor.stop()
     except Exception as e:
         print(f"{Fore.RED}Fatal error: {e}")
+
         sys.exit(1)
